@@ -1,0 +1,4 @@
+['cesm2_lens']
+  0%|          | 0/1 [00:00<?, ?it/s]/glade/work/smagahey/UCSB/codes/paper1/make_files/read_tsdata_multiscenario_smiles.py:140: RuntimeWarning: Converting a CFTimeIndex with dates from a non-standard calendar, 'noleap', to a pandas.DatetimeIndex, which uses dates from the standard calendar.  This may lead to subtle errors in operations that depend on the length of time between dates.
+  ens_sst['time']=resampled.indexes['time'].to_datetimeindex()
+/var/spool/pbs/mom_priv/jobs/1280289.casper-pbs.SC: line 15: 67042 Killed                  python read_ts_data_smiles.py
